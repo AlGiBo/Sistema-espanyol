@@ -1,0 +1,6 @@
+{
+  "name": "Relleu",
+  "description": "Joc tàctil i minimalista de geografia física d'Espanya amb puntuacions en Redis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

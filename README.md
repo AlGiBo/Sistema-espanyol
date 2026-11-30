@@ -1,11 +1,31 @@
-<div align="center">
+# Relleu — Joc de Geografia Física
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Joc web tàctil i minimalista per practicar el mapa físic d'Espanya (31 ubicacions: relleu, rius, costes i illes), preparat per executar-se completament amb **Docker Compose** (aplicació web + Redis persistent).
 
-  <h1>Built with AI Studio</h2>
+## Execució amb Docker Compose
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+```bash
+docker compose up --build
+```
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+Un cop arrencat, obre el navegador (o el mòbil dins la mateixa xarxa):
 
-</div>
+- `http://localhost:3000`
+
+Per executar-lo en segon pla:
+
+```bash
+docker compose up -d --build
+```
+
+Per aturar els contenidors (mantenint les puntuacions de Redis):
+
+```bash
+docker compose down
+```
+
+Per reiniciar també les dades de Redis:
+
+```bash
+docker compose down -v
+```
